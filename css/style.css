@@ -1,22 +1,14 @@
-/* =========================================================
-   VARIÁVEIS GLOBAIS (:root) - NEBULOSA DARK
-   ========================================================= */
 :root {
   --bg-void: #240046;
   --bg-surface: #240046;
   --bg-card: #240046;
   --borda-hud: rgba(255, 158, 0, 0.3);
-
   --accent: #FF9E00;
-
   --texto-principal: #FFFFFF;
   --texto-secundario: #FFFFFF;
-
-  /* Fontes Quadradas / Geométricas */
   --fonte-display: 'Orbitron', sans-serif;
   --fonte-quadrada: 'Chakra Petch', sans-serif;
   --fonte-mono: 'JetBrains Mono', monospace;
-
   --transicao: all 0.25s cubic-bezier(0.25, 0.8, 0.25, 1);
 }
 
@@ -87,9 +79,7 @@ ul {
   text-shadow: 0 0 12px rgba(255, 158, 0, 0.45), 0 0 24px rgba(255, 255, 255, 0.16);
 }
 
-/* =========================================================
-   ENTRADA ANIMADA: "BEM-VINDO AO MEU PORTFÓLIO"
-   ========================================================= */
+/* Entrada */
 @keyframes barraEntrada {
   0% { width: 0%; }
   100% { width: 100%; }
@@ -181,9 +171,7 @@ ul {
   animation: barraEntrada 1.8s cubic-bezier(0.22, 1, 0.36, 1) forwards;
 }
 
-/* =========================================================
-   FUNDO ANIMADO: ILUSTRAÇÃO TROPICAL / SUNSET
-   ========================================================= */
+/* Fundo animado */
 @keyframes glowPulse {
   0%, 100% { opacity: 0.76; transform: translateY(0); }
   50% { opacity: 1; transform: translateY(-8px); }
@@ -287,9 +275,6 @@ ul {
   }
 }
 
-/* =========================================================
-   ANIMAÇÕES AUXILIARES
-   ========================================================= */
 @keyframes piscarCursor {
   0%, 100% { opacity: 1; }
   50% { opacity: 0; }
@@ -301,9 +286,7 @@ ul {
   100% { box-shadow: 0 0 0 0 rgba(255, 158, 0, 0); }
 }
 
-/* =========================================================
-   CABEÇALHO HUD
-   ========================================================= */
+/* Cabeçalho */
 .header {
   position: sticky;
   top: 0;
@@ -375,7 +358,6 @@ ul {
   box-shadow: 0 0 18px rgba(255, 158, 0, 0.65);
 }
 
-/* Cabeçalhos de Seção */
 .section-head {
   margin-bottom: 2.5rem;
 }
@@ -396,9 +378,7 @@ ul {
   letter-spacing: 1px;
 }
 
-/* =========================================================
-   SEÇÃO HERO
-   ========================================================= */
+/* Hero */
 .hero {
   padding: 5.5rem 0;
   position: relative;
@@ -469,7 +449,6 @@ ul {
   gap: 1rem;
 }
 
-/* Botões Quadrados Chanfrados */
 .btn {
   display: inline-flex;
   align-items: center;
@@ -515,7 +494,6 @@ ul {
   width: 100%;
 }
 
-/* Moldura Foto Hero */
 .hero-imagem-wrapper {
   display: flex;
   align-items: center;
@@ -562,9 +540,9 @@ ul {
 
 .foto-perfil {
   width: 100%;
-  height: 340px;
+  height: 360px;
   object-fit: cover;
-  object-position: center top;
+  object-position: center 20%;
   background-color: #240046;
 }
 
@@ -582,9 +560,7 @@ ul {
   font-weight: 700;
 }
 
-/* =========================================================
-   SEÇÃO SOBRE MIM (BENTO GRID)
-   ========================================================= */
+/* Sobre */
 .bento-sobre {
   display: grid;
   grid-template-columns: 2fr 1fr;
@@ -644,9 +620,7 @@ ul {
   color: var(--accent);
 }
 
-/* =========================================================
-   SEÇÃO HABILIDADES
-   ========================================================= */
+/* Habilidades */
 .skills-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
@@ -692,9 +666,7 @@ ul {
   font-size: 0.95rem;
 }
 
-/* =========================================================
-   SEÇÃO PROJETOS (5 CARDS)
-   ========================================================= */
+/* Projetos */
 .projetos-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -761,7 +733,6 @@ ul {
   transform: scale(1.06);
 }
 
-/* 5º Card ocupa a linha inteira no desktop */
 .projeto-destaque {
   grid-column: span 2;
   display: grid;
@@ -843,9 +814,7 @@ ul {
   color: var(--accent);
 }
 
-/* =========================================================
-   SEÇÃO CONTATO
-   ========================================================= */
+/* Contato */
 .contato-wrapper {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -894,7 +863,6 @@ ul {
   color: var(--accent);
 }
 
-/* Formulário */
 .contato-form {
   background: var(--bg-card);
   border: 1px solid rgba(255, 158, 0, 0.4);
@@ -934,9 +902,7 @@ ul {
   box-shadow: 0 0 15px rgba(255, 158, 0, 0.25);
 }
 
-/* =========================================================
-   RODAPÉ
-   ========================================================= */
+/* Rodapé */
 .footer {
   padding: 2rem 0;
   border-top: 1px solid rgba(255, 158, 0, 0.3);
@@ -970,9 +936,7 @@ ul {
   transform: translateY(-3px);
 }
 
-/* =========================================================
-   RESPONSIVIDADE (MEDIA QUERIES)
-   ========================================================= */
+/* Responsividade */
 @media (max-width: 900px) {
   .hero-grid {
     grid-template-columns: 1fr;
