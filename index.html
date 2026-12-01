@@ -4,57 +4,64 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>João Marcos Oliveira Peres // CYBER.DEV</title>
-  
-  <!-- Favicon -->
+
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23240046'/%3E%3Crect x='7' y='11' width='50' height='42' rx='6' fill='none' stroke='%23FF9E00' stroke-width='5'/%3E%3Cpath d='M20 24L31 32L20 40' fill='none' stroke='%23FF9E00' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cline x1='35' y1='40' x2='45' y2='40' stroke='%23FF9E00' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
-  
-  <!-- Fontes e Ícones -->
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=JetBrains+Mono:wght@400;600;700&family=Orbitron:wght@600;700;800;900&display=swap" rel="stylesheet">
   <script src="https://unpkg.com/@phosphor-icons/web"></script>
-  
+
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-  <!-- Entrada animada -->
-  <div class="cyber-intro" aria-hidden="true">
-    <div class="intro-box">
-      <div class="intro-code">// INITIALIZING_SYSTEM_INTERFACE</div>
-      <div class="intro-title">BEM-VINDO AO MEU PORTFÓLIO</div>
-      <div class="intro-sub">JOÃO MARCOS OLIVEIRA PERES • CYBER.DEV</div>
-      <div class="intro-loader">
-        <div class="intro-loader-bar"></div>
-      </div>
-    </div>
-  </div>
-
-  <!-- Background animado -->
   <svg class="sunset-animated-bg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
     <defs>
       <linearGradient id="sunset-sky-gradient" x1="0" y1="0" x2="0" y2="1">
-        <stop offset="0" stop-color="#302078" />
-        <stop offset="0.3" stop-color="#58217D" />
-        <stop offset="0.54" stop-color="#A4227D" />
-        <stop offset="0.72" stop-color="#E8307F" />
-        <stop offset="0.86" stop-color="#FF684E" />
-        <stop offset="0.94" stop-color="#FF9E00" />
+        <stop offset="0" stop-color="#22125C" />
+        <stop offset="0.3" stop-color="#4A1A73" />
+        <stop offset="0.54" stop-color="#8F1F76" />
+        <stop offset="0.73" stop-color="#D4306F" />
+        <stop offset="0.87" stop-color="#F66745" />
+        <stop offset="0.96" stop-color="#FF9D1C" />
         <stop offset="1" stop-color="#240046" />
       </linearGradient>
-      <radialGradient id="sunset-glow-gradient" cx="50%" cy="68%" r="58%">
-        <stop offset="0" stop-color="#FF9E00" stop-opacity="0.42" />
-        <stop offset="0.5" stop-color="#E8307F" stop-opacity="0.2" />
+      <radialGradient id="sunset-glow-gradient" cx="50%" cy="54%" r="54%">
+        <stop offset="0" stop-color="#FFB838" stop-opacity="0.38" />
+        <stop offset="0.42" stop-color="#FF6B47" stop-opacity="0.18" />
+        <stop offset="0.78" stop-color="#B82574" stop-opacity="0.06" />
         <stop offset="1" stop-color="#240046" stop-opacity="0" />
       </radialGradient>
+      <radialGradient id="sunset-sun-scatter" cx="50%" cy="50%" r="50%">
+        <stop offset="0" stop-color="#FFD466" stop-opacity="0.46" />
+        <stop offset="0.35" stop-color="#FF9724" stop-opacity="0.22" />
+        <stop offset="0.7" stop-color="#F25A48" stop-opacity="0.07" />
+        <stop offset="1" stop-color="#FF9724" stop-opacity="0" />
+      </radialGradient>
       <linearGradient id="sunset-disc-gradient" x1="0" y1="0" x2="0" y2="1">
-        <stop offset="0" stop-color="#FFB02E" />
-        <stop offset="0.62" stop-color="#FF8A19" />
-        <stop offset="1" stop-color="#FF684E" />
+        <stop offset="0" stop-color="#FFF0A8" />
+        <stop offset="0.24" stop-color="#FFC43D" />
+        <stop offset="0.62" stop-color="#FF8429" />
+        <stop offset="1" stop-color="#E6445A" />
       </linearGradient>
+      <radialGradient id="sunset-disc-core" cx="50%" cy="42%" r="62%">
+        <stop offset="0" stop-color="#FFFBE0" stop-opacity="0.55" />
+        <stop offset="0.55" stop-color="#FFD15C" stop-opacity="0.14" />
+        <stop offset="1" stop-color="#FF7A2E" stop-opacity="0" />
+      </radialGradient>
       <clipPath id="sunset-grid-clip">
         <path d="M0 570 H1440 V900 H0 Z" />
       </clipPath>
+      <linearGradient id="sunset-grid-fade-grad" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#000000" />
+        <stop offset="0.08" stop-color="#FFFFFF" />
+        <stop offset="0.86" stop-color="#FFFFFF" />
+        <stop offset="1" stop-color="#000000" />
+      </linearGradient>
+      <mask id="sunset-grid-mask" maskUnits="userSpaceOnUse" x="0" y="570" width="1440" height="330">
+        <rect x="0" y="570" width="1440" height="330" fill="url(#sunset-grid-fade-grad)" />
+      </mask>
       <linearGradient id="sunset-floor-gradient" x1="0" y1="0" x2="0" y2="1">
         <stop offset="0" stop-color="#31104F" />
         <stop offset="1" stop-color="#12001F" />
@@ -65,6 +72,9 @@
           <feMergeNode in="glow" />
           <feMergeNode in="SourceGraphic" />
         </feMerge>
+      </filter>
+      <filter id="sunset-scatter-blur" x="-50%" y="-50%" width="200%" height="200%" color-interpolation-filters="sRGB">
+        <feGaussianBlur stdDeviation="32" />
       </filter>
     </defs>
 
@@ -86,7 +96,12 @@
       <circle cx="1326" cy="291" r="1" /><circle cx="1391" cy="156" r="1.2" />
     </g>
 
-    <circle class="sunset-sun" cx="720" cy="432" r="190" fill="url(#sunset-disc-gradient)" />
+    <circle class="sunset-sun-scatter" cx="720" cy="432" r="410" fill="url(#sunset-sun-scatter)" filter="url(#sunset-scatter-blur)" />
+    <g class="sunset-sun">
+      <circle cx="720" cy="432" r="190" fill="url(#sunset-disc-gradient)" />
+      <circle cx="720" cy="432" r="190" fill="url(#sunset-disc-core)" />
+    </g>
+
     <path d="M0 638 C162 606 283 627 411 606 S671 626 810 601 S1080 626 1214 600 S1362 613 1440 588 V670 H0 Z" fill="#42155F" opacity="0.72" />
     <g class="sunset-skyline-far" fill="#36104F" opacity="0.82">
       <path d="M0 646 V603 H29 V589 H42 V603 H69 V617 H96 V576 H117 V565 H124 V538 H129 V565 H145 V616 H168 V592 H201 V646 Z" />
@@ -104,18 +119,18 @@
     <g class="sunset-grid" clip-path="url(#sunset-grid-clip)">
       <path d="M0 570 H1440 V900 H0 Z" fill="url(#sunset-floor-gradient)" />
       <path d="M720 570 L0 900 M720 570 L120 900 M720 570 L240 900 M720 570 L360 900 M720 570 L480 900 M720 570 L600 900 M720 570 L720 900 M720 570 L840 900 M720 570 L960 900 M720 570 L1080 900 M720 570 L1200 900 M720 570 L1320 900 M720 570 L1440 900" fill="none" stroke="#E35CFF" stroke-opacity="0.62" stroke-width="1.25" />
-      <g class="sunset-grid-flow" fill="none" stroke="#C45DFF" stroke-width="1.5" filter="url(#sunset-neon-glow)">
-        <path d="M0 572 H1440" stroke-opacity="0.72" />
-        <path d="M0 582 H1440" stroke-opacity="0.68" />
-        <path d="M0 595 H1440" stroke-opacity="0.64" />
-        <path d="M0 612 H1440" stroke-opacity="0.6" />
-        <path d="M0 635 H1440" stroke-opacity="0.56" />
-        <path d="M0 666 H1440" stroke-opacity="0.52" />
-        <path d="M0 708 H1440" stroke-opacity="0.48" />
-        <path d="M0 764 H1440" stroke-opacity="0.44" />
-        <path d="M0 835 H1440" stroke-opacity="0.4" />
+      <g class="sunset-grid-flow" mask="url(#sunset-grid-mask)" fill="none" stroke="#C45DFF" stroke-width="1.5" filter="url(#sunset-neon-glow)">
+        <path class="grid-line-1" d="M0 572 H1440" />
+        <path class="grid-line-2" d="M0 582 H1440" />
+        <path class="grid-line-3" d="M0 595 H1440" />
+        <path class="grid-line-4" d="M0 612 H1440" />
+        <path class="grid-line-5" d="M0 635 H1440" />
+        <path class="grid-line-6" d="M0 666 H1440" />
+        <path class="grid-line-7" d="M0 708 H1440" />
+        <path class="grid-line-8" d="M0 764 H1440" />
+        <path class="grid-line-9" d="M0 835 H1440" />
+        <path class="grid-line-10" d="M0 915 H1440" />
       </g>
-      <path d="M0 570 H1440" stroke="#FF9E00" stroke-opacity="0.76" stroke-width="2" filter="url(#sunset-neon-glow)" />
     </g>
 
     <g transform="translate(0 -45)">
@@ -144,8 +159,7 @@
     </g>
   </svg>
 
-  <!-- Cabeçalho -->
-  <header class="header">
+  <header class="header nav-slide-box">
     <div class="container header-content">
       <a href="#inicio" class="logo">
         <i class="ph-bold ph-terminal-window"></i>
@@ -164,10 +178,9 @@
   </header>
 
   <main>
-    <!-- Hero -->
     <section id="inicio" class="hero">
       <div class="container hero-grid">
-        <div class="hero-texto">
+        <div class="hero-texto build-box">
           <div class="cyber-tag">
             <span class="pulse-dot"></span>
             <span>SYSTEM_ONLINE // ADS • IFTM</span>
@@ -192,14 +205,14 @@
           </div>
         </div>
 
-        <div class="hero-imagem-wrapper">
-          <div class="cyber-frame">
+        <div class="hero-imagem-wrapper build-box">
+          <div class="cyber-frame tilt-3d">
             <span class="corner tl"></span>
             <span class="corner br"></span>
-            <img 
-              src="img/foto-perfil.jpg" 
+            <img
+              src="img/foto-perfil.jpg"
               onerror="if(!this.dataset.t){this.dataset.t=1;this.src='img/perfil.png';}else if(this.dataset.t==1){this.dataset.t=2;this.src='img/perfil.jpeg';}else if(this.dataset.t==2){this.dataset.t=3;this.src='img/Perfil.jpg';}else if(this.dataset.t==3){this.dataset.t=4;this.src='img/foto.jpg';}"
-              alt="Foto de perfil de João Marcos Oliveira Peres" 
+              alt="Foto de perfil de João Marcos Oliveira Peres"
               class="foto-perfil"
             >
             <div class="frame-footer">
@@ -211,16 +224,15 @@
       </div>
     </section>
 
-    <!-- Sobre -->
     <section id="sobre" class="secao secao-borda">
       <div class="container">
-        <div class="section-head">
+        <div class="section-head build-box">
           <span class="sec-code">[ MÓDULO 01 // PERFIL ]</span>
           <h2 class="titulo-secao">Sobre <span class="accent">Mim</span></h2>
         </div>
-        
+
         <div class="bento-sobre">
-          <article class="cyber-card card-principal">
+          <article class="cyber-card card-principal build-box tilt-3d">
             <h3><i class="ph-duotone ph-code-block"></i> Arquitetura & Mentalidade</h3>
             <p>
               Sou <strong>João Marcos Oliveira Peres</strong>, estudante de <strong>Análise e Desenvolvimento de Sistemas</strong> pelo Instituto Federal do Triângulo Mineiro (IFTM). Busco unir código limpo, arquitetura sólida e interfaces rápidas.
@@ -230,13 +242,13 @@
             </p>
           </article>
 
-          <article class="cyber-card">
+          <article class="cyber-card build-box tilt-3d">
             <h3><i class="ph-duotone ph-graduation-cap"></i> Formação</h3>
             <p><strong>ADS — IFTM Campus Paracatu</strong></p>
             <span class="mono-destaque">STATUS: EM_ANDAMENTO</span>
           </article>
 
-          <article class="cyber-card">
+          <article class="cyber-card build-box tilt-3d">
             <h3><i class="ph-duotone ph-game-controller"></i> Fora da Rede</h3>
             <p>Hardware e otimização de PCs, jogos competitivos, automobilismo e colecionáveis técnicos.</p>
           </article>
@@ -244,58 +256,57 @@
       </div>
     </section>
 
-    <!-- Habilidades -->
     <section id="skills" class="secao secao-escura secao-borda">
       <div class="container">
-        <div class="section-head">
+        <div class="section-head build-box">
           <span class="sec-code">[ MÓDULO 02 // ARSENAL TÉCNICO ]</span>
           <h2 class="titulo-secao">Stack & <span class="accent">Habilidades</span></h2>
         </div>
-        
+
         <div class="skills-grid">
-          <article class="skill-card">
+          <article class="skill-card build-box tilt-3d">
             <i class="ph-duotone ph-file-html skill-icon"></i>
             <h3>HTML5 Semântico</h3>
             <p>Estruturação limpa, acessível e otimizada para aplicações web modernas.</p>
           </article>
 
-          <article class="skill-card">
+          <article class="skill-card build-box tilt-3d">
             <i class="ph-duotone ph-file-css skill-icon"></i>
             <h3>CSS3 & Animações</h3>
             <p>Layouts responsivos com CSS Grid, Flexbox, variáveis e animações keyframe.</p>
           </article>
 
-          <article class="skill-card">
+          <article class="skill-card build-box tilt-3d">
             <i class="ph-duotone ph-coffee skill-icon"></i>
             <h3>Java & POO</h3>
             <p>Programação Orientada a Objetos, modelagem de classes e lógica estruturada.</p>
           </article>
 
-          <article class="skill-card">
+          <article class="skill-card build-box tilt-3d">
             <i class="ph-duotone ph-terminal-window skill-icon"></i>
             <h3>Python</h3>
             <p>Desenvolvimento de scripts, automação de tarefas e lógica de programação.</p>
           </article>
 
-          <article class="skill-card">
+          <article class="skill-card build-box tilt-3d">
             <i class="ph-duotone ph-code-block skill-icon"></i>
             <h3>Linguagem C</h3>
             <p>Programação estruturada, lógica de baixo nível e fundamentos de sistemas.</p>
           </article>
 
-          <article class="skill-card">
+          <article class="skill-card build-box tilt-3d">
             <i class="ph-duotone ph-database skill-icon"></i>
             <h3>PostgreSQL</h3>
             <p>Bancos de dados relacionais, consultas SQL, integridade e funções.</p>
           </article>
 
-          <article class="skill-card">
+          <article class="skill-card build-box tilt-3d">
             <i class="ph-duotone ph-linux-logo skill-icon"></i>
             <h3>Linux & Redes</h3>
             <p>Administração Debian, servidores Samba/FTP e automação via shell.</p>
           </article>
 
-          <article class="skill-card">
+          <article class="skill-card build-box tilt-3d">
             <i class="ph-duotone ph-circuitry skill-icon"></i>
             <h3>Arduino & ESP32</h3>
             <p>Prototipagem de circuitos, sensores e integração hardware-software.</p>
@@ -304,16 +315,15 @@
       </div>
     </section>
 
-    <!-- Projetos -->
     <section id="projetos" class="secao secao-borda">
       <div class="container">
-        <div class="section-head">
+        <div class="section-head build-box">
           <span class="sec-code">[ MÓDULO 03 // REPOSITÓRIO DE EXECUÇÃO ]</span>
           <h2 class="titulo-secao">Projetos em <span class="accent">Destaque</span></h2>
         </div>
-        
+
         <div class="projetos-grid">
-          <article class="projeto-card">
+          <article class="projeto-card build-box tilt-3d">
             <div class="projeto-img-box">
               <span class="proj-badge live">LIVE // APP</span>
               <img src="img/Projeto-WinTune.png" alt="Captura de tela da interface do WinTune Script Builder 1.0">
@@ -337,7 +347,7 @@
             </div>
           </article>
 
-          <article class="projeto-card">
+          <article class="projeto-card build-box tilt-3d">
             <div class="projeto-img-box">
               <span class="proj-badge live">LIVE // APP</span>
               <img src="img/Projeto-FinanceJM.png" alt="Captura de tela do dashboard financeiro JM Finance v1.0 com gráfico de despesas e extrato">
@@ -361,7 +371,7 @@
             </div>
           </article>
 
-          <article class="projeto-card">
+          <article class="projeto-card build-box tilt-3d">
             <div class="projeto-img-box">
               <span class="proj-badge study">ESTUDO // PGWEB</span>
               <img src="img/PROJETO-LOJA.png" alt="Captura de tela da página inicial da loja virtual de tecnologia">
@@ -382,7 +392,7 @@
             </div>
           </article>
 
-          <article class="projeto-card">
+          <article class="projeto-card build-box tilt-3d">
             <div class="projeto-img-box">
               <span class="proj-badge study">ESTUDO // PGWEB</span>
               <img src="img/PROJETO-WEBSITE-SERVICO.png" alt="Captura de tela de landing page com tema escuro para serviço de otimização de PC">
@@ -403,7 +413,7 @@
             </div>
           </article>
 
-          <article class="projeto-card projeto-destaque">
+          <article class="projeto-card projeto-destaque build-box tilt-3d">
             <div class="projeto-img-box">
               <span class="proj-badge study">ESTUDO // PGWEB</span>
               <img src="img/Projeto-CurriculoWEB.png" alt="Captura de tela da página de Currículo Web com foto de perfil, contato e formação acadêmica">
@@ -428,10 +438,9 @@
       </div>
     </section>
 
-    <!-- Contato -->
     <section id="contato" class="secao secao-escura">
       <div class="container contato-wrapper">
-        <div class="contato-info">
+        <div class="contato-info build-box">
           <div class="section-head">
             <span class="sec-code">[ MÓDULO 04 // UPLINK DIRETO ]</span>
             <h2 class="titulo-secao">Iniciar <span class="accent">Conexão</span></h2>
@@ -456,7 +465,7 @@
           </div>
         </div>
 
-        <form class="contato-form" action="mailto:joaomarcosperes12345@gmail.com" method="POST" enctype="text/plain">
+        <form class="contato-form build-box tilt-3d" action="mailto:joaomarcosperes12345@gmail.com" method="POST" enctype="text/plain">
           <div class="campo-grupo">
             <label for="nome">Identificação // Nome</label>
             <input type="text" id="nome" name="nome" placeholder="Seu nome completo" required>
@@ -477,8 +486,7 @@
     </section>
   </main>
 
-  <!-- Rodapé -->
-  <footer class="footer">
+  <footer class="footer build-box">
     <div class="container footer-content">
       <p>&copy; 2026 João Marcos Oliveira Peres // Construído com HTML5 & CSS3 puro.</p>
       <a href="#inicio" class="voltar-topo" aria-label="Voltar ao topo">
@@ -486,6 +494,281 @@
       </a>
     </div>
   </footer>
+
+  <script>
+    (function () {
+      if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        return;
+      }
+
+      const agents = [
+        { id: 'PTR-1', color: '#FF9E00' },
+        { id: 'PTR-2', color: '#FFFFFF' },
+        { id: 'PTR-3', color: '#FF684E' }
+      ];
+
+      const offscreenOrigins = [
+        { name: 'off-left',         xFactor: -1.15, yFactor: 0.0,   rotY: -18, rotX: 7,   anchor: 'right' },
+        { name: 'off-right',        xFactor: 1.15,  yFactor: 0.0,   rotY: 18,  rotX: -7,  anchor: 'left' },
+        { name: 'off-top',          xFactor: 0.0,   yFactor: -1.15, rotY: 12,  rotX: 14,  anchor: 'bottom' },
+        { name: 'off-bottom',       xFactor: 0.0,   yFactor: 1.15,  rotY: -12, rotX: -14, anchor: 'top' },
+        { name: 'off-top-left',     xFactor: -1.1,  yFactor: -0.95, rotY: -16, rotX: 11,  anchor: 'br' },
+        { name: 'off-top-right',    xFactor: 1.1,   yFactor: -0.95, rotY: 16,  rotX: 11,  anchor: 'bl' },
+        { name: 'off-bottom-left',  xFactor: -1.1,  yFactor: 0.95,  rotY: -16, rotX: -11, anchor: 'tr' },
+        { name: 'off-bottom-right', xFactor: 1.1,   yFactor: 0.95,  rotY: 16,  rotX: -11, anchor: 'tl' }
+      ];
+
+      function buildOffscreenQueue(len) {
+        const list = [];
+        let prev = '';
+        for (let i = 0; i < len; i++) {
+          const candidates = offscreenOrigins.filter((o) => o.name !== prev);
+          const pick = candidates[Math.floor(Math.random() * candidates.length)];
+          list.push(pick);
+          prev = pick.name;
+        }
+        return list;
+      }
+
+      const stage = document.createElement('div');
+      stage.className = 'build-stage-layer';
+      stage.setAttribute('aria-hidden', 'true');
+      document.body.appendChild(stage);
+
+      function makePointer(id, color) {
+        const node = document.createElement('div');
+        node.className = 'live-pointer';
+        node.style.setProperty('--ptr-color', color);
+        node.innerHTML = `
+          <svg viewBox="0 0 24 24" width="22" height="22">
+            <path d="M3 2L20 11L12 13.5L9.5 21L3 2Z" fill="${color}" stroke="#12001F" stroke-width="1.6" stroke-linejoin="round" />
+          </svg>
+          <span class="live-pointer-label">${id}</span>
+        `;
+        stage.appendChild(node);
+        return { el: node };
+      }
+
+      const pointerNodes = agents.map((ag) => makePointer(ag.id, ag.color));
+      const navPointer = makePointer('PTR-NAV', '#FF9E00');
+
+      function placePointer(ptr, x, y, alpha, grabbing) {
+        ptr.el.style.opacity = alpha.toFixed(3);
+        ptr.el.style.transform = `translate3d(${x.toFixed(1)}px, ${y.toFixed(1)}px, 0) scale(${grabbing ? 0.94 : 1})`;
+      }
+
+      function easeSmooth(t) {
+        return t < 0.5
+          ? 4 * t * t * t
+          : 1 - Math.pow(-2 * t + 2, 3) / 2;
+      }
+
+      function easeOutQuad(t) {
+        return 1 - (1 - t) * (1 - t);
+      }
+
+      function anchorPoint(anchor, x, y, w, h) {
+        switch (anchor) {
+          case 'left':   return [x, y + h * 0.5];
+          case 'right':  return [x + w, y + h * 0.5];
+          case 'top':    return [x + w * 0.5, y];
+          case 'bottom': return [x + w * 0.5, y + h];
+          case 'tl':     return [x, y];
+          case 'tr':     return [x + w, y];
+          case 'bl':     return [x, y + h];
+          default:       return [x + w, y + h];
+        }
+      }
+
+      const navBox = document.querySelector('.nav-slide-box');
+      const targets = Array.from(document.querySelectorAll('.build-box'));
+      const queue = buildOffscreenQueue(targets.length);
+      const totalDuration = 5000;
+      const startTime = performance.now();
+
+      const navTask = navBox ? {
+        box: navBox,
+        beginAt: 0,
+        endAt: 1350,
+        settled: false
+      } : null;
+
+      const tasks = targets.map((box, idx) => {
+        const ptr = pointerNodes[idx % pointerNodes.length];
+        const origin = queue[idx];
+        const slotDuration = 1400;
+        const maxStart = Math.max(0, totalDuration - slotDuration);
+        const beginAt = targets.length > 1 ? (idx / (targets.length - 1)) * maxStart : 0;
+
+        const ghost = document.createElement('div');
+        ghost.className = 'wire-ghost';
+        ghost.style.setProperty('--ghost-color', agents[idx % agents.length].color);
+        stage.appendChild(ghost);
+
+        return {
+          box,
+          ptr,
+          origin,
+          beginAt,
+          endAt: beginAt + slotDuration,
+          ghost,
+          settled: false
+        };
+      });
+
+      function finishNav() {
+        if (!navTask || navTask.settled) return;
+        navTask.settled = true;
+        navTask.box.style.opacity = '';
+        navTask.box.style.transform = '';
+        navTask.box.classList.add('build-settled');
+        placePointer(navPointer, -120, -120, 0, false);
+      }
+
+      function finishTask(task) {
+        task.settled = true;
+        task.box.style.opacity = '';
+        task.box.style.transform = '';
+        task.box.classList.add('build-settled');
+        task.ghost.style.opacity = '0';
+      }
+
+      function tick(now) {
+        const elapsed = now - startTime;
+        const activePointers = new Set();
+        const vw = window.innerWidth;
+        const vh = window.innerHeight;
+
+        if (navTask && !navTask.settled) {
+          const nRect = navTask.box.getBoundingClientRect();
+          const nRaw = Math.min(1, Math.max(0, (elapsed - navTask.beginAt) / (navTask.endAt - navTask.beginAt)));
+          const nEase = easeSmooth(nRaw);
+
+          const startSlideX = -nRect.width - 60;
+          const curSlideX = startSlideX + (0 - startSlideX) * nEase;
+
+          navTask.box.style.opacity = easeOutQuad(Math.min(1, nRaw * 1.3)).toFixed(3);
+          navTask.box.style.transform = `translate3d(${curSlideX.toFixed(1)}px, 0, 0)`;
+
+          const ptrX = Math.min(vw - 36, Math.max(12, nRect.left + curSlideX + nRect.width - 28));
+          const ptrY = nRect.top + nRect.height * 0.5;
+          const ptrAlpha = nRaw > 0.85 ? (1 - nRaw) / 0.15 : 1;
+          placePointer(navPointer, ptrX, ptrY, Math.max(0, Math.min(1, ptrAlpha)), nRaw < 0.85);
+
+          if (nRaw >= 1) {
+            finishNav();
+          }
+        }
+
+        tasks.forEach((task) => {
+          if (task.settled) return;
+
+          const rect = task.box.getBoundingClientRect();
+          const inBand = rect.bottom > -240 && rect.top < vh + 240;
+
+          if (!inBand && elapsed >= task.beginAt) {
+            finishTask(task);
+            return;
+          }
+
+          if (elapsed < task.beginAt) {
+            task.box.style.opacity = '0';
+            task.ghost.style.opacity = '0';
+            return;
+          }
+
+          const rawT = Math.min(1, Math.max(0, (elapsed - task.beginAt) / (task.endAt - task.beginAt)));
+          const e = easeSmooth(rawT);
+          const invE = 1 - e;
+
+          const startW = Math.min(rect.width, Math.max(104, rect.width * 0.62));
+          const startH = Math.min(rect.height, Math.max(54, rect.height * 0.62));
+
+          const startX = task.origin.xFactor !== 0
+            ? (task.origin.xFactor < 0 ? -startW - 48 : vw + 48)
+            : rect.left;
+
+          const startY = task.origin.yFactor !== 0
+            ? (task.origin.yFactor < 0 ? -startH - 48 : vh + 48)
+            : rect.top;
+
+          const curX = startX + (rect.left - startX) * e;
+          const curY = startY + (rect.top - startY) * e;
+          const curW = startW + (rect.width - startW) * e;
+          const curH = startH + (rect.height - startH) * e;
+
+          const curRotY = (task.origin.rotY * invE).toFixed(2);
+          const curRotX = (task.origin.rotX * invE).toFixed(2);
+          const curZ = (-45 * invE).toFixed(1);
+
+          const fadeOut = rawT > 0.72 ? (1 - rawT) / 0.28 : 1;
+          task.ghost.style.opacity = (0.72 * fadeOut).toFixed(3);
+          task.ghost.style.left = `${curX.toFixed(1)}px`;
+          task.ghost.style.top = `${curY.toFixed(1)}px`;
+          task.ghost.style.width = `${curW.toFixed(1)}px`;
+          task.ghost.style.height = `${curH.toFixed(1)}px`;
+          task.ghost.style.transform = `perspective(950px) rotateY(${curRotY}deg) rotateX(${curRotX}deg) translateZ(${curZ}px)`;
+
+          task.box.style.opacity = easeOutQuad(Math.min(1, rawT * 1.25)).toFixed(3);
+          task.box.style.transform = `perspective(950px) translate3d(${(curX - rect.left).toFixed(1)}px, ${(curY - rect.top).toFixed(1)}px, ${curZ}px) rotateY(${curRotY}deg) rotateX(${curRotX}deg) scale(${(curW / Math.max(1, rect.width)).toFixed(3)}, ${(curH / Math.max(1, rect.height)).toFixed(3)})`;
+
+          const [hx, hy] = anchorPoint(task.origin.anchor, curX, curY, curW, curH);
+          const clampedX = Math.min(vw - 28, Math.max(8, hx));
+          const clampedY = Math.min(vh - 28, Math.max(8, hy));
+          const ptrAlpha = rawT < 0.12 ? rawT / 0.12 : rawT > 0.84 ? (1 - rawT) / 0.16 : 1;
+          activePointers.add(task.ptr);
+          placePointer(task.ptr, clampedX, clampedY, Math.max(0, Math.min(1, ptrAlpha)), rawT >= 0.12 && rawT <= 0.84);
+
+          if (rawT >= 1) {
+            finishTask(task);
+          }
+        });
+
+        pointerNodes.forEach((p) => {
+          if (!activePointers.has(p)) {
+            placePointer(p, -120, -120, 0, false);
+          }
+        });
+
+        if (elapsed < totalDuration + 120) {
+          requestAnimationFrame(tick);
+        } else {
+          finishNav();
+          tasks.forEach(finishTask);
+          stage.remove();
+          initCardTilt();
+        }
+      }
+
+      function initCardTilt() {
+        const tiltEls = document.querySelectorAll('.tilt-3d');
+        tiltEls.forEach((el) => {
+          let rafId = null;
+
+          el.addEventListener('mousemove', (e) => {
+            const r = el.getBoundingClientRect();
+            if (!r.width || !r.height) return;
+            const nx = (e.clientX - r.left) / r.width - 0.5;
+            const ny = (e.clientY - r.top) / r.height - 0.5;
+            const rotY = (nx * 14).toFixed(2);
+            const rotX = (-ny * 12).toFixed(2);
+
+            if (rafId) cancelAnimationFrame(rafId);
+            rafId = requestAnimationFrame(() => {
+              el.style.transform = `perspective(950px) rotateX(${rotX}deg) rotateY(${rotY}deg) translateY(-4px)`;
+            });
+          });
+
+          el.addEventListener('mouseleave', () => {
+            if (rafId) cancelAnimationFrame(rafId);
+            el.style.transform = '';
+          });
+        });
+      }
+
+      requestAnimationFrame(tick);
+    })();
+  </script>
 
 </body>
 </html>
