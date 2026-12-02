@@ -9,155 +9,85 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=JetBrains+Mono:wght@400;600;700&family=Orbitron:wght@600;700;800;900&display=swap" rel="stylesheet">
-  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600&family=JetBrains+Mono:wght@400;700&family=Orbitron:wght@700;800&display=swap" rel="stylesheet">
+  <!-- Ícones: só os dois pesos usados (bold e duotone) -->
+  <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/bold/style.css">
+  <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/duotone/style.css">
 
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-  <svg class="sunset-animated-bg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+  <!-- Fundo synthwave: camada estática (pintada uma vez) -->
+  <svg class="sunset-animated-bg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
     <defs>
-      <linearGradient id="sunset-sky-gradient" x1="0" y1="0" x2="0" y2="1">
-        <stop offset="0" stop-color="#22125C" />
-        <stop offset="0.3" stop-color="#4A1A73" />
-        <stop offset="0.54" stop-color="#8F1F76" />
-        <stop offset="0.73" stop-color="#D4306F" />
-        <stop offset="0.87" stop-color="#F66745" />
-        <stop offset="0.96" stop-color="#FF9D1C" />
-        <stop offset="1" stop-color="#240046" />
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#0d0026"/><stop offset="0.4" stop-color="#2e0a63"/>
+        <stop offset="0.7" stop-color="#8c1d87"/><stop offset="0.88" stop-color="#ff4f7b"/>
+        <stop offset="1" stop-color="#ffa63d"/>
       </linearGradient>
-      <radialGradient id="sunset-glow-gradient" cx="50%" cy="54%" r="54%">
-        <stop offset="0" stop-color="#FFB838" stop-opacity="0.38" />
-        <stop offset="0.42" stop-color="#FF6B47" stop-opacity="0.18" />
-        <stop offset="0.78" stop-color="#B82574" stop-opacity="0.06" />
-        <stop offset="1" stop-color="#240046" stop-opacity="0" />
+      <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#ffe45c"/><stop offset="0.45" stop-color="#ff9a3c"/>
+        <stop offset="1" stop-color="#ff2f87"/>
+      </linearGradient>
+      <radialGradient id="halo" cx="50%" cy="50%" r="50%">
+        <stop offset="0" stop-color="#ff7a3c" stop-opacity="0.45"/><stop offset="1" stop-color="#ff3f9a" stop-opacity="0"/>
       </radialGradient>
-      <radialGradient id="sunset-sun-scatter" cx="50%" cy="50%" r="50%">
-        <stop offset="0" stop-color="#FFD466" stop-opacity="0.46" />
-        <stop offset="0.35" stop-color="#FF9724" stop-opacity="0.22" />
-        <stop offset="0.7" stop-color="#F25A48" stop-opacity="0.07" />
-        <stop offset="1" stop-color="#FF9724" stop-opacity="0" />
-      </radialGradient>
-      <linearGradient id="sunset-disc-gradient" x1="0" y1="0" x2="0" y2="1">
-        <stop offset="0" stop-color="#FFF0A8" />
-        <stop offset="0.24" stop-color="#FFC43D" />
-        <stop offset="0.62" stop-color="#FF8429" />
-        <stop offset="1" stop-color="#E6445A" />
+      <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#2a0a4f"/><stop offset="1" stop-color="#0c001c"/>
       </linearGradient>
-      <radialGradient id="sunset-disc-core" cx="50%" cy="42%" r="62%">
-        <stop offset="0" stop-color="#FFFBE0" stop-opacity="0.55" />
-        <stop offset="0.55" stop-color="#FFD15C" stop-opacity="0.14" />
-        <stop offset="1" stop-color="#FF7A2E" stop-opacity="0" />
-      </radialGradient>
-      <clipPath id="sunset-grid-clip">
-        <path d="M0 570 H1440 V900 H0 Z" />
-      </clipPath>
-      <linearGradient id="sunset-grid-fade-grad" x1="0" y1="0" x2="0" y2="1">
-        <stop offset="0" stop-color="#000000" />
-        <stop offset="0.08" stop-color="#FFFFFF" />
-        <stop offset="0.86" stop-color="#FFFFFF" />
-        <stop offset="1" stop-color="#000000" />
+      <linearGradient id="hz" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0" stop-color="#19e6ff" stop-opacity="0"/><stop offset="0.5" stop-color="#8ff3ff"/>
+        <stop offset="1" stop-color="#19e6ff" stop-opacity="0"/>
       </linearGradient>
-      <mask id="sunset-grid-mask" maskUnits="userSpaceOnUse" x="0" y="570" width="1440" height="330">
-        <rect x="0" y="570" width="1440" height="330" fill="url(#sunset-grid-fade-grad)" />
-      </mask>
-      <linearGradient id="sunset-floor-gradient" x1="0" y1="0" x2="0" y2="1">
-        <stop offset="0" stop-color="#31104F" />
-        <stop offset="1" stop-color="#12001F" />
-      </linearGradient>
-      <filter id="sunset-neon-glow" x="-20%" y="-100%" width="140%" height="300%" color-interpolation-filters="sRGB">
-        <feGaussianBlur stdDeviation="3" result="glow" />
-        <feMerge>
-          <feMergeNode in="glow" />
-          <feMergeNode in="SourceGraphic" />
-        </feMerge>
-      </filter>
-      <filter id="sunset-scatter-blur" x="-50%" y="-50%" width="200%" height="200%" color-interpolation-filters="sRGB">
-        <feGaussianBlur stdDeviation="32" />
-      </filter>
+      <mask id="sunmask"><rect width="1440" height="560" fill="#fff"/><rect x="520" y="432" width="400" height="2" fill="#000"/><rect x="520" y="454" width="400" height="3" fill="#000"/><rect x="520" y="475" width="400" height="5" fill="#000"/><rect x="520" y="496" width="400" height="7" fill="#000"/><rect x="520" y="517" width="400" height="9" fill="#000"/><rect x="520" y="538" width="400" height="11" fill="#000"/></mask>
     </defs>
 
-    <rect width="1440" height="900" fill="url(#sunset-sky-gradient)" />
-    <rect class="sunset-glow parallax-sky" width="1440" height="900" fill="url(#sunset-glow-gradient)" />
+    <rect width="1440" height="560" fill="url(#sky)"/>
+    <g fill="#fff" opacity="0.5"><circle cx="88" cy="160" r="1.3"/><circle cx="85" cy="254" r="1.3"/><circle cx="1240" cy="202" r="1"/><circle cx="605" cy="224" r="1.3"/><circle cx="64" cy="286" r="1"/><circle cx="1025" cy="231" r="0.8"/><circle cx="471" cy="229" r="0.8"/><circle cx="1355" cy="183" r="1.3"/><circle cx="1124" cy="51" r="0.8"/><circle cx="1059" cy="176" r="1"/><circle cx="394" cy="74" r="1"/><circle cx="541" cy="260" r="0.8"/><circle cx="206" cy="26" r="1"/><circle cx="113" cy="247" r="1"/><circle cx="889" cy="164" r="0.8"/><circle cx="1277" cy="271" r="1.3"/><circle cx="642" cy="247" r="1"/><circle cx="995" cy="230" r="1"/><circle cx="833" cy="33" r="1.3"/><circle cx="1143" cy="236" r="0.8"/><circle cx="1007" cy="281" r="0.8"/><circle cx="834" cy="245" r="1"/></g>
+    <circle cx="720" cy="470" r="330" fill="url(#halo)"/>
+    <circle cx="720" cy="470" r="175" fill="url(#sun)" mask="url(#sunmask)"/>
+    <path d="M0 560V473H50V467H100V509H134V472H188V520H221V494H271V521H302V527H358V475H405V531H437V524H492V528H517V502H551V473H574V476H616V466H650V544H686V547H726V544H748V547H775V548H814V540H871V500H898V503H940V496H994V524H1017V519H1075V519H1122V483H1162V530H1188V505H1210V526H1245V484H1297V479H1344V507H1370V489H1409V493H1436V531H1440V560Z" fill="#4a1480" opacity="0.55"/>
+    <path d="M0 560V524H38V545H93V531H144V536H169V523H198V531H250V512H296V510H324V546H361V520H396V535H435V536H481V538H507V538H557V546H587V533H609V536H644V550H676V551H718V540H774V552H809V540H843V527H889V523H912V536H960V530H991V525H1017V508H1058V508H1080V542H1123V524H1164V516H1205V535H1247V516H1299V543H1332V545H1370V521H1414V511H1437V523H1440V560Z" fill="#1d0540" opacity="1"/>
 
-    <g class="sunset-clouds" fill="none" stroke="#FFFFFF" stroke-linecap="round">
-      <path d="M-80 182 C120 142 239 165 405 132 S708 116 866 143" stroke-opacity="0.035" stroke-width="2" />
-      <path d="M550 187 C720 160 893 176 1070 148 S1320 137 1518 162" stroke="#F45A91" stroke-opacity="0.045" stroke-width="3" />
-      <path d="M-40 260 C134 233 230 246 343 226" stroke="#FF9E00" stroke-opacity="0.04" stroke-width="2" />
-      <path d="M1050 249 C1180 219 1320 229 1490 205" stroke-opacity="0.035" stroke-width="2" />
-    </g>
+    <rect y="560" width="1440" height="340" fill="url(#floor)"/>
+    <path d="M720 560L0 900M720 560L120 900M720 560L240 900M720 560L360 900M720 560L480 900M720 560L600 900M720 560L720 900M720 560L840 900M720 560L960 900M720 560L1080 900M720 560L1200 900M720 560L1320 900M720 560L1440 900" stroke="#ff3fd0" stroke-opacity="0.5" stroke-width="1.3" fill="none"/>
+    <rect y="557" width="1440" height="5" fill="url(#hz)"/>
+  </svg>
 
-    <g class="sunset-particles" fill="#FFFFFF">
-      <circle cx="112" cy="124" r="1.4" /><circle cx="246" cy="334" r="1" />
-      <circle cx="384" cy="103" r="1.4" /><circle cx="508" cy="281" r="1" />
-      <circle cx="624" cy="137" r="1" /><circle cx="836" cy="109" r="1.4" />
-      <circle cx="1018" cy="324" r="1" /><circle cx="1176" cy="118" r="1.4" />
-      <circle cx="1326" cy="291" r="1" /><circle cx="1391" cy="156" r="1.2" />
-    </g>
-
-    <circle class="sunset-sun-scatter" cx="720" cy="432" r="410" fill="url(#sunset-sun-scatter)" filter="url(#sunset-scatter-blur)" />
-    <g class="sunset-sun">
-      <circle cx="720" cy="432" r="190" fill="url(#sunset-disc-gradient)" />
-      <circle cx="720" cy="432" r="190" fill="url(#sunset-disc-core)" />
-    </g>
-
-    <path d="M0 638 C162 606 283 627 411 606 S671 626 810 601 S1080 626 1214 600 S1362 613 1440 588 V670 H0 Z" fill="#42155F" opacity="0.72" />
-    <g class="sunset-skyline-far" fill="#36104F" opacity="0.82">
-      <path d="M0 646 V603 H29 V589 H42 V603 H69 V617 H96 V576 H117 V565 H124 V538 H129 V565 H145 V616 H168 V592 H201 V646 Z" />
-      <path d="M185 646 V605 H214 V574 H230 V554 H237 V508 H243 V482 H247 V508 H265 V574 H291 V595 H319 V646 Z" />
-      <path d="M320 646 V617 H351 V580 H368 V564 H378 V586 H398 V646 Z" />
-      <path d="M424 646 V590 H448 V566 H463 V590 H480 V621 H506 V646 Z" />
-      <path d="M540 646 V609 H564 V580 H576 V547 H583 V521 H587 V547 H603 V580 H619 V613 H643 V646 Z" />
-      <path d="M788 646 V614 H814 V586 H833 V566 H843 V599 H867 V646 Z" />
-      <path d="M918 646 V610 H943 V568 H956 V548 H962 V524 H966 V548 H983 V584 H1004 V646 Z" />
-      <path d="M1034 646 V616 H1060 V584 H1085 V562 H1092 V588 H1112 V646 Z" />
-      <path d="M1150 646 V604 H1171 V582 H1190 V545 H1197 V520 H1202 V545 H1218 V582 H1234 V646 Z" />
-      <path d="M1274 646 V614 H1305 V580 H1328 V599 H1350 V566 H1361 V541 H1366 V566 H1384 V611 H1440 V646 Z" />
-    </g>
-
-    <g class="sunset-grid" clip-path="url(#sunset-grid-clip)">
-      <path d="M0 570 H1440 V900 H0 Z" fill="url(#sunset-floor-gradient)" />
-      <path d="M720 570 L0 900 M720 570 L120 900 M720 570 L240 900 M720 570 L360 900 M720 570 L480 900 M720 570 L600 900 M720 570 L720 900 M720 570 L840 900 M720 570 L960 900 M720 570 L1080 900 M720 570 L1200 900 M720 570 L1320 900 M720 570 L1440 900" fill="none" stroke="#E35CFF" stroke-opacity="0.62" stroke-width="1.25" />
-      <g class="sunset-grid-flow" mask="url(#sunset-grid-mask)" fill="none" stroke="#C45DFF" stroke-width="1.5" filter="url(#sunset-neon-glow)">
-        <path class="grid-line-1" d="M0 572 H1440" />
-        <path class="grid-line-2" d="M0 582 H1440" />
-        <path class="grid-line-3" d="M0 595 H1440" />
-        <path class="grid-line-4" d="M0 612 H1440" />
-        <path class="grid-line-5" d="M0 635 H1440" />
-        <path class="grid-line-6" d="M0 666 H1440" />
-        <path class="grid-line-7" d="M0 708 H1440" />
-        <path class="grid-line-8" d="M0 764 H1440" />
-        <path class="grid-line-9" d="M0 835 H1440" />
-        <path class="grid-line-10" d="M0 915 H1440" />
+  <!-- Camada pequena só com as linhas horizontais em movimento -->
+  <svg class="sunset-grid-flow-layer" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
+    <defs><clipPath id="flow-clip"><rect y="562" width="1440" height="338"/></clipPath></defs>
+    <g clip-path="url(#flow-clip)" fill="none" stroke="#ff3fd0">
+      <path d="M-200 560.0H1640" stroke-width="1.00" style="--dy:1.7px;--o0:0.00;--o1:0.28"/>
+      <path d="M-200 561.7H1640" stroke-width="1.13" style="--dy:6.3px;--o0:0.28;--o1:0.35"/>
+      <path d="M-200 568.0H1640" stroke-width="1.25" style="--dy:11.5px;--o0:0.35;--o1:0.41"/>
+      <path d="M-200 579.5H1640" stroke-width="1.38" style="--dy:17.2px;--o0:0.41;--o1:0.47"/>
+      <path d="M-200 596.7H1640" stroke-width="1.51" style="--dy:23.3px;--o0:0.47;--o1:0.54"/>
+      <path d="M-200 620.0H1640" stroke-width="1.64" style="--dy:29.6px;--o0:0.54;--o1:0.60"/>
+      <path d="M-200 649.6H1640" stroke-width="1.76" style="--dy:36.2px;--o0:0.60;--o1:0.67"/>
+      <path d="M-200 685.8H1640" stroke-width="1.89" style="--dy:43.0px;--o0:0.67;--o1:0.73"/>
+      <path d="M-200 728.7H1640" stroke-width="2.02" style="--dy:49.9px;--o0:0.73;--o1:0.79"/>
+      <path d="M-200 778.6H1640" stroke-width="2.15" style="--dy:57.0px;--o0:0.79;--o1:0.86"/>
+      <path d="M-200 835.7H1640" stroke-width="2.27" style="--dy:64.3px;--o0:0.86;--o1:0.92"/>
+      <path d="M-200 900.0H1640" stroke-width="2.40" style="--dy:71.7px;--o0:0.92;--o1:0.00"/>
       </g>
-    </g>
+  </svg>
 
-    <g transform="translate(0 -45)">
-      <g class="sunset-skyline-near" fill="#240046">
-        <path d="M0 650 V627 H28 V609 H45 V599 H58 V615 H76 V585 H94 V571 H101 V555 H106 V571 H122 V616 H139 V604 H166 V578 H190 V598 H207 V628 H229 V603 H252 V583 H262 V566 H268 V506 H273 V472 H279 V506 H294 V564 H310 V589 H331 V623 H350 V599 H373 V579 H383 V557 H389 V539 H394 V557 H406 V580 H428 V624 H449 V605 H470 V586 H487 V620 H511 V595 H528 V567 H543 V551 H548 V567 H565 V599 H581 V628 H602 V604 H623 V585 H642 V619 H664 V594 H681 V576 H695 V592 H711 V624 H735 V603 H757 V577 H776 V563 H783 V577 H799 V622 H821 V599 H843 V579 H859 V605 H877 V627 H899 V601 H920 V568 H934 V543 H940 V568 H956 V593 H975 V625 H997 V603 H1018 V584 H1035 V608 H1054 V630 H1074 V603 H1095 V571 H1114 V556 H1121 V571 H1136 V601 H1155 V624 H1175 V600 H1198 V578 H1216 V604 H1236 V627 H1256 V598 H1274 V574 H1290 V585 H1306 V621 H1328 V600 H1350 V581 H1365 V600 H1381 V627 H1400 V609 H1420 V598 H1430 V609 H1440 V650 Z" />
-        <g class="sunset-windows" fill="#FFE3A1" opacity="0.95" filter="url(#sunset-neon-glow)">
-          <rect x="101" y="582" width="4" height="9" /><rect x="111" y="582" width="4" height="9" />
-          <rect x="101" y="598" width="4" height="9" /><rect x="111" y="598" width="4" height="9" />
-          <rect x="172" y="588" width="4" height="9" /><rect x="181" y="588" width="4" height="9" />
-          <rect x="274" y="520" width="4" height="10" /><rect x="284" y="520" width="4" height="10" />
-          <rect x="274" y="538" width="4" height="10" /><rect x="284" y="538" width="4" height="10" />
-          <rect x="274" y="556" width="4" height="10" /><rect x="284" y="556" width="4" height="10" />
-          <rect x="388" y="568" width="4" height="9" /><rect x="397" y="568" width="4" height="9" />
-          <rect x="388" y="584" width="4" height="9" /><rect x="397" y="584" width="4" height="9" />
-          <rect x="539" y="578" width="4" height="9" /><rect x="550" y="578" width="4" height="9" />
-          <rect x="539" y="594" width="4" height="9" /><rect x="550" y="594" width="4" height="9" />
-          <rect x="687" y="600" width="4" height="8" /><rect x="696" y="600" width="4" height="8" />
-          <rect x="767" y="596" width="4" height="9" /><rect x="779" y="596" width="4" height="9" />
-          <rect x="931" y="578" width="4" height="10" /><rect x="942" y="578" width="4" height="10" />
-          <rect x="931" y="595" width="4" height="10" /><rect x="942" y="595" width="4" height="10" />
-          <rect x="1109" y="582" width="4" height="9" /><rect x="1120" y="582" width="4" height="9" />
-          <rect x="1109" y="598" width="4" height="9" /><rect x="1120" y="598" width="4" height="9" />
-          <rect x="1283" y="588" width="4" height="9" /><rect x="1293" y="588" width="4" height="9" />
-        </g>
-      </g>
+  <!-- Palmeiras em primeiro plano -->
+  <svg class="sunset-palms" viewBox="0 0 1440 440" aria-hidden="true" focusable="false">
+    <defs><symbol id="palm" overflow="visible"><path d="M-5 0C1-60-9-130 9-205L17-203C2-128 12-58 6 0Z"/>
+<g transform="translate(13 -204)">
+<g transform="rotate(-78)"><path d="M0 0C22-26 66-34 112-6C72-18 36-12 0 0Z"/></g><g transform="rotate(-48)"><path d="M0 0C22-26 66-34 112-6C72-18 36-12 0 0Z"/></g><g transform="rotate(-18)"><path d="M0 0C22-26 66-34 112-6C72-18 36-12 0 0Z"/></g><g transform="rotate(14)"><path d="M0 0C22-26 66-34 112-6C72-18 36-12 0 0Z"/></g><g transform="rotate(44)"><path d="M0 0C22-26 66-34 112-6C72-18 36-12 0 0Z"/></g>
+</g><g transform="translate(13 -204) scale(-1 1)"><g transform="rotate(-78)"><path d="M0 0C22-26 66-34 112-6C72-18 36-12 0 0Z"/></g><g transform="rotate(-48)"><path d="M0 0C22-26 66-34 112-6C72-18 36-12 0 0Z"/></g><g transform="rotate(-18)"><path d="M0 0C22-26 66-34 112-6C72-18 36-12 0 0Z"/></g><g transform="rotate(14)"><path d="M0 0C22-26 66-34 112-6C72-18 36-12 0 0Z"/></g><g transform="rotate(44)"><path d="M0 0C22-26 66-34 112-6C72-18 36-12 0 0Z"/></g></g></symbol></defs>
+    <g fill="#0c001c">
+      <use href="#palm" transform="translate(120 440) scale(1.1)"/>
+      <use href="#palm" transform="translate(270 440) scale(0.75)"/>
+      <use href="#palm" transform="translate(1290 440) scale(-1.15 1.15)"/>
+      <use href="#palm" transform="translate(1150 440) scale(-0.75 0.75)"/>
     </g>
   </svg>
+  <div class="sunset-shade" aria-hidden="true"></div>
 
   <header class="header nav-slide-box">
     <div class="container header-content">
@@ -211,9 +141,12 @@
             <span class="corner br"></span>
             <img
               src="img/foto-perfil.jpg"
+              width="280" height="360"
               onerror="if(!this.dataset.t){this.dataset.t=1;this.src='img/perfil.png';}else if(this.dataset.t==1){this.dataset.t=2;this.src='img/perfil.jpeg';}else if(this.dataset.t==2){this.dataset.t=3;this.src='img/Perfil.jpg';}else if(this.dataset.t==3){this.dataset.t=4;this.src='img/foto.jpg';}"
               alt="Foto de perfil de João Marcos Oliveira Peres"
               class="foto-perfil"
+              decoding="async"
+              fetchpriority="high"
             >
             <div class="frame-footer">
               <span>ID // JOAO99Z</span>
@@ -326,7 +259,7 @@
           <article class="projeto-card build-box tilt-3d">
             <div class="projeto-img-box">
               <span class="proj-badge live">LIVE // APP</span>
-              <img src="img/Projeto-WinTune.png" alt="Captura de tela da interface do WinTune Script Builder 1.0">
+              <img src="img/Projeto-WinTune.png" loading="lazy" decoding="async" alt="Captura de tela da interface do WinTune Script Builder 1.0">
             </div>
             <div class="projeto-conteudo">
               <h3>WinTune Script Builder 1.0</h3>
@@ -350,7 +283,7 @@
           <article class="projeto-card build-box tilt-3d">
             <div class="projeto-img-box">
               <span class="proj-badge live">LIVE // APP</span>
-              <img src="img/Projeto-FinanceJM.png" alt="Captura de tela do dashboard financeiro JM Finance v1.0 com gráfico de despesas e extrato">
+              <img src="img/Projeto-FinanceJM.png" loading="lazy" decoding="async" alt="Captura de tela do dashboard financeiro JM Finance v1.0 com gráfico de despesas e extrato">
             </div>
             <div class="projeto-conteudo">
               <h3>JM Finance v1.0</h3>
@@ -374,7 +307,7 @@
           <article class="projeto-card build-box tilt-3d">
             <div class="projeto-img-box">
               <span class="proj-badge study">ESTUDO // PGWEB</span>
-              <img src="img/PROJETO-LOJA.png" alt="Captura de tela da página inicial da loja virtual de tecnologia">
+              <img src="img/PROJETO-LOJA.png" loading="lazy" decoding="async" alt="Captura de tela da página inicial da loja virtual de tecnologia">
             </div>
             <div class="projeto-conteudo">
               <h3>Tech Store — Projeto de Estudo</h3>
@@ -395,7 +328,7 @@
           <article class="projeto-card build-box tilt-3d">
             <div class="projeto-img-box">
               <span class="proj-badge study">ESTUDO // PGWEB</span>
-              <img src="img/PROJETO-WEBSITE-SERVICO.png" alt="Captura de tela de landing page com tema escuro para serviço de otimização de PC">
+              <img src="img/PROJETO-WEBSITE-SERVICO.png" loading="lazy" decoding="async" alt="Captura de tela de landing page com tema escuro para serviço de otimização de PC">
             </div>
             <div class="projeto-conteudo">
               <h3>Landing Page — Projeto de Estudo</h3>
@@ -416,7 +349,7 @@
           <article class="projeto-card projeto-destaque build-box tilt-3d">
             <div class="projeto-img-box">
               <span class="proj-badge study">ESTUDO // PGWEB</span>
-              <img src="img/Projeto-CurriculoWEB.png" alt="Captura de tela da página de Currículo Web com foto de perfil, contato e formação acadêmica">
+              <img src="img/Projeto-CurriculoWEB.png" loading="lazy" decoding="async" alt="Captura de tela da página de Currículo Web com foto de perfil, contato e formação acadêmica">
             </div>
             <div class="projeto-conteudo">
               <h3>Currículo Web — Projeto de Estudo</h3>
@@ -458,6 +391,10 @@
               <i class="ph-bold ph-linkedin-logo"></i>
               <span>LinkedIn</span>
             </a>
+            <a href="https://www.instagram.com/_joaomarcos14x/" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Instagram">
+              <i class="ph-bold ph-instagram-logo"></i>
+              <span>Instagram</span>
+            </a>
             <a href="mailto:joaomarcosperes12345@gmail.com" class="social-btn" aria-label="E-mail">
               <i class="ph-bold ph-envelope-simple"></i>
               <span>E-mail</span>
@@ -465,7 +402,7 @@
           </div>
         </div>
 
-        <form class="contato-form build-box tilt-3d" action="mailto:joaomarcosperes12345@gmail.com" method="POST" enctype="text/plain">
+        <form class="contato-form build-box" action="mailto:joaomarcosperes12345@gmail.com" method="POST" enctype="text/plain">
           <div class="campo-grupo">
             <label for="nome">Identificação // Nome</label>
             <input type="text" id="nome" name="nome" placeholder="Seu nome completo" required>
@@ -495,280 +432,6 @@
     </div>
   </footer>
 
-  <script>
-    (function () {
-      if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-        return;
-      }
-
-      const agents = [
-        { id: 'PTR-1', color: '#FF9E00' },
-        { id: 'PTR-2', color: '#FFFFFF' },
-        { id: 'PTR-3', color: '#FF684E' }
-      ];
-
-      const offscreenOrigins = [
-        { name: 'off-left',         xFactor: -1.15, yFactor: 0.0,   rotY: -18, rotX: 7,   anchor: 'right' },
-        { name: 'off-right',        xFactor: 1.15,  yFactor: 0.0,   rotY: 18,  rotX: -7,  anchor: 'left' },
-        { name: 'off-top',          xFactor: 0.0,   yFactor: -1.15, rotY: 12,  rotX: 14,  anchor: 'bottom' },
-        { name: 'off-bottom',       xFactor: 0.0,   yFactor: 1.15,  rotY: -12, rotX: -14, anchor: 'top' },
-        { name: 'off-top-left',     xFactor: -1.1,  yFactor: -0.95, rotY: -16, rotX: 11,  anchor: 'br' },
-        { name: 'off-top-right',    xFactor: 1.1,   yFactor: -0.95, rotY: 16,  rotX: 11,  anchor: 'bl' },
-        { name: 'off-bottom-left',  xFactor: -1.1,  yFactor: 0.95,  rotY: -16, rotX: -11, anchor: 'tr' },
-        { name: 'off-bottom-right', xFactor: 1.1,   yFactor: 0.95,  rotY: 16,  rotX: -11, anchor: 'tl' }
-      ];
-
-      function buildOffscreenQueue(len) {
-        const list = [];
-        let prev = '';
-        for (let i = 0; i < len; i++) {
-          const candidates = offscreenOrigins.filter((o) => o.name !== prev);
-          const pick = candidates[Math.floor(Math.random() * candidates.length)];
-          list.push(pick);
-          prev = pick.name;
-        }
-        return list;
-      }
-
-      const stage = document.createElement('div');
-      stage.className = 'build-stage-layer';
-      stage.setAttribute('aria-hidden', 'true');
-      document.body.appendChild(stage);
-
-      function makePointer(id, color) {
-        const node = document.createElement('div');
-        node.className = 'live-pointer';
-        node.style.setProperty('--ptr-color', color);
-        node.innerHTML = `
-          <svg viewBox="0 0 24 24" width="22" height="22">
-            <path d="M3 2L20 11L12 13.5L9.5 21L3 2Z" fill="${color}" stroke="#12001F" stroke-width="1.6" stroke-linejoin="round" />
-          </svg>
-          <span class="live-pointer-label">${id}</span>
-        `;
-        stage.appendChild(node);
-        return { el: node };
-      }
-
-      const pointerNodes = agents.map((ag) => makePointer(ag.id, ag.color));
-      const navPointer = makePointer('PTR-NAV', '#FF9E00');
-
-      function placePointer(ptr, x, y, alpha, grabbing) {
-        ptr.el.style.opacity = alpha.toFixed(3);
-        ptr.el.style.transform = `translate3d(${x.toFixed(1)}px, ${y.toFixed(1)}px, 0) scale(${grabbing ? 0.94 : 1})`;
-      }
-
-      function easeSmooth(t) {
-        return t < 0.5
-          ? 4 * t * t * t
-          : 1 - Math.pow(-2 * t + 2, 3) / 2;
-      }
-
-      function easeOutQuad(t) {
-        return 1 - (1 - t) * (1 - t);
-      }
-
-      function anchorPoint(anchor, x, y, w, h) {
-        switch (anchor) {
-          case 'left':   return [x, y + h * 0.5];
-          case 'right':  return [x + w, y + h * 0.5];
-          case 'top':    return [x + w * 0.5, y];
-          case 'bottom': return [x + w * 0.5, y + h];
-          case 'tl':     return [x, y];
-          case 'tr':     return [x + w, y];
-          case 'bl':     return [x, y + h];
-          default:       return [x + w, y + h];
-        }
-      }
-
-      const navBox = document.querySelector('.nav-slide-box');
-      const targets = Array.from(document.querySelectorAll('.build-box'));
-      const queue = buildOffscreenQueue(targets.length);
-      const totalDuration = 5000;
-      const startTime = performance.now();
-
-      const navTask = navBox ? {
-        box: navBox,
-        beginAt: 0,
-        endAt: 1350,
-        settled: false
-      } : null;
-
-      const tasks = targets.map((box, idx) => {
-        const ptr = pointerNodes[idx % pointerNodes.length];
-        const origin = queue[idx];
-        const slotDuration = 1400;
-        const maxStart = Math.max(0, totalDuration - slotDuration);
-        const beginAt = targets.length > 1 ? (idx / (targets.length - 1)) * maxStart : 0;
-
-        const ghost = document.createElement('div');
-        ghost.className = 'wire-ghost';
-        ghost.style.setProperty('--ghost-color', agents[idx % agents.length].color);
-        stage.appendChild(ghost);
-
-        return {
-          box,
-          ptr,
-          origin,
-          beginAt,
-          endAt: beginAt + slotDuration,
-          ghost,
-          settled: false
-        };
-      });
-
-      function finishNav() {
-        if (!navTask || navTask.settled) return;
-        navTask.settled = true;
-        navTask.box.style.opacity = '';
-        navTask.box.style.transform = '';
-        navTask.box.classList.add('build-settled');
-        placePointer(navPointer, -120, -120, 0, false);
-      }
-
-      function finishTask(task) {
-        task.settled = true;
-        task.box.style.opacity = '';
-        task.box.style.transform = '';
-        task.box.classList.add('build-settled');
-        task.ghost.style.opacity = '0';
-      }
-
-      function tick(now) {
-        const elapsed = now - startTime;
-        const activePointers = new Set();
-        const vw = window.innerWidth;
-        const vh = window.innerHeight;
-
-        if (navTask && !navTask.settled) {
-          const nRect = navTask.box.getBoundingClientRect();
-          const nRaw = Math.min(1, Math.max(0, (elapsed - navTask.beginAt) / (navTask.endAt - navTask.beginAt)));
-          const nEase = easeSmooth(nRaw);
-
-          const startSlideX = -nRect.width - 60;
-          const curSlideX = startSlideX + (0 - startSlideX) * nEase;
-
-          navTask.box.style.opacity = easeOutQuad(Math.min(1, nRaw * 1.3)).toFixed(3);
-          navTask.box.style.transform = `translate3d(${curSlideX.toFixed(1)}px, 0, 0)`;
-
-          const ptrX = Math.min(vw - 36, Math.max(12, nRect.left + curSlideX + nRect.width - 28));
-          const ptrY = nRect.top + nRect.height * 0.5;
-          const ptrAlpha = nRaw > 0.85 ? (1 - nRaw) / 0.15 : 1;
-          placePointer(navPointer, ptrX, ptrY, Math.max(0, Math.min(1, ptrAlpha)), nRaw < 0.85);
-
-          if (nRaw >= 1) {
-            finishNav();
-          }
-        }
-
-        tasks.forEach((task) => {
-          if (task.settled) return;
-
-          const rect = task.box.getBoundingClientRect();
-          const inBand = rect.bottom > -240 && rect.top < vh + 240;
-
-          if (!inBand && elapsed >= task.beginAt) {
-            finishTask(task);
-            return;
-          }
-
-          if (elapsed < task.beginAt) {
-            task.box.style.opacity = '0';
-            task.ghost.style.opacity = '0';
-            return;
-          }
-
-          const rawT = Math.min(1, Math.max(0, (elapsed - task.beginAt) / (task.endAt - task.beginAt)));
-          const e = easeSmooth(rawT);
-          const invE = 1 - e;
-
-          const startW = Math.min(rect.width, Math.max(104, rect.width * 0.62));
-          const startH = Math.min(rect.height, Math.max(54, rect.height * 0.62));
-
-          const startX = task.origin.xFactor !== 0
-            ? (task.origin.xFactor < 0 ? -startW - 48 : vw + 48)
-            : rect.left;
-
-          const startY = task.origin.yFactor !== 0
-            ? (task.origin.yFactor < 0 ? -startH - 48 : vh + 48)
-            : rect.top;
-
-          const curX = startX + (rect.left - startX) * e;
-          const curY = startY + (rect.top - startY) * e;
-          const curW = startW + (rect.width - startW) * e;
-          const curH = startH + (rect.height - startH) * e;
-
-          const curRotY = (task.origin.rotY * invE).toFixed(2);
-          const curRotX = (task.origin.rotX * invE).toFixed(2);
-          const curZ = (-45 * invE).toFixed(1);
-
-          const fadeOut = rawT > 0.72 ? (1 - rawT) / 0.28 : 1;
-          task.ghost.style.opacity = (0.72 * fadeOut).toFixed(3);
-          task.ghost.style.left = `${curX.toFixed(1)}px`;
-          task.ghost.style.top = `${curY.toFixed(1)}px`;
-          task.ghost.style.width = `${curW.toFixed(1)}px`;
-          task.ghost.style.height = `${curH.toFixed(1)}px`;
-          task.ghost.style.transform = `perspective(950px) rotateY(${curRotY}deg) rotateX(${curRotX}deg) translateZ(${curZ}px)`;
-
-          task.box.style.opacity = easeOutQuad(Math.min(1, rawT * 1.25)).toFixed(3);
-          task.box.style.transform = `perspective(950px) translate3d(${(curX - rect.left).toFixed(1)}px, ${(curY - rect.top).toFixed(1)}px, ${curZ}px) rotateY(${curRotY}deg) rotateX(${curRotX}deg) scale(${(curW / Math.max(1, rect.width)).toFixed(3)}, ${(curH / Math.max(1, rect.height)).toFixed(3)})`;
-
-          const [hx, hy] = anchorPoint(task.origin.anchor, curX, curY, curW, curH);
-          const clampedX = Math.min(vw - 28, Math.max(8, hx));
-          const clampedY = Math.min(vh - 28, Math.max(8, hy));
-          const ptrAlpha = rawT < 0.12 ? rawT / 0.12 : rawT > 0.84 ? (1 - rawT) / 0.16 : 1;
-          activePointers.add(task.ptr);
-          placePointer(task.ptr, clampedX, clampedY, Math.max(0, Math.min(1, ptrAlpha)), rawT >= 0.12 && rawT <= 0.84);
-
-          if (rawT >= 1) {
-            finishTask(task);
-          }
-        });
-
-        pointerNodes.forEach((p) => {
-          if (!activePointers.has(p)) {
-            placePointer(p, -120, -120, 0, false);
-          }
-        });
-
-        if (elapsed < totalDuration + 120) {
-          requestAnimationFrame(tick);
-        } else {
-          finishNav();
-          tasks.forEach(finishTask);
-          stage.remove();
-          initCardTilt();
-        }
-      }
-
-      function initCardTilt() {
-        const tiltEls = document.querySelectorAll('.tilt-3d');
-        tiltEls.forEach((el) => {
-          let rafId = null;
-
-          el.addEventListener('mousemove', (e) => {
-            const r = el.getBoundingClientRect();
-            if (!r.width || !r.height) return;
-            const nx = (e.clientX - r.left) / r.width - 0.5;
-            const ny = (e.clientY - r.top) / r.height - 0.5;
-            const rotY = (nx * 14).toFixed(2);
-            const rotX = (-ny * 12).toFixed(2);
-
-            if (rafId) cancelAnimationFrame(rafId);
-            rafId = requestAnimationFrame(() => {
-              el.style.transform = `perspective(950px) rotateX(${rotX}deg) rotateY(${rotY}deg) translateY(-4px)`;
-            });
-          });
-
-          el.addEventListener('mouseleave', () => {
-            if (rafId) cancelAnimationFrame(rafId);
-            el.style.transform = '';
-          });
-        });
-      }
-
-      requestAnimationFrame(tick);
-    })();
-  </script>
-
+  <script src="js/intro.js" defer></script>
 </body>
 </html>
