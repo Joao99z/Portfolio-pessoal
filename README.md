@@ -1,6 +1,6 @@
 # Portfólio — João Marcos Oliveira Peres
 
-Site pessoal desenvolvido para apresentar meu perfil, habilidades técnicas, projetos e formas de contato. O visual combina uma paleta roxa e laranja com um cenário Synthwave inspirado na estética Vice City (GTA 6), feito em SVG, e uma animação de entrada em que cursores "montam" a página.
+Site pessoal desenvolvido para apresentar meu perfil, habilidades técnicas, projetos e formas de contato. O visual combina uma paleta roxa e laranja com um cenário Synthwave inspirado em Vice City (GTA 6), feito em SVG, e uma animação de entrada em que cursores "montam" a página.
 
 ## Conteúdo
 
@@ -13,7 +13,7 @@ Site pessoal desenvolvido para apresentar meu perfil, habilidades técnicas, pro
 ## Destaques visuais
 
 - **Cenário Synthwave:** céu em degradê, sol listrado, skyline em silhueta, palmeiras em primeiro plano e um chão em perspectiva com linhas em movimento contínuo.
-- **Intro "agent build":** três cursores (PTR-1, PTR-2 e PTR-3) desenham cada bloco no lugar, arrastando do canto superior esquerdo ao inferior direito, enquanto o conteúdo é revelado junto. Qualquer clique, tecla ou rolagem pula a animação.
+- **Intro "agent build":** três cursores (PTR-1, PTR-2 e PTR-3) desenham cada bloco no lugar, arrastando do canto superior esquerdo ao inferior direito, enquanto o conteúdo é revelado junto. Qualquer clique, tecla ou rolagem pula a animação. No celular, ela é substituída por uma entrada leve ao rolar.
 - **Efeito 3D nos cards:** inclinação suave ao passar o mouse, ativa apenas em dispositivos com mouse.
 
 ## Tecnologias
@@ -47,7 +47,7 @@ O projeto é estático: não utiliza framework, back-end, gerenciador de pacotes
 ## Desempenho e acessibilidade
 
 - O fundo é dividido em camadas: o SVG principal é estático e pintado uma vez; apenas o grid do chão se move, em uma camada pequena e isolada, usando somente `transform` e `opacity`.
-- Em telas de até 900px o grid fica parado, e a intro de entrada não roda abaixo de 700px.
+- No celular (abaixo de 700px) a intro dos cursores dá lugar a uma entrada leve: os blocos surgem com fade e deslize suave ao rolar a página (`IntersectionObserver`, só `opacity` e `transform`). O grid do fundo continua animado, um pouco mais lento.
 - Com `prefers-reduced-motion` ativo, as animações e a intro são desativadas.
 - Os cards grandes não usam `clip-path`, o que deixa o efeito 3D mais leve.
 

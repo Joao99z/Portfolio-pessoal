@@ -180,7 +180,7 @@ ul {
   pointer-events: none;
 }
 
-/* escurece um pouco para manter o texto legível */
+/* escurece levemente para manter o texto legível */
 .sunset-shade {
   position: fixed;
   inset: 0;
@@ -195,9 +195,10 @@ ul {
   to   { transform: translateY(var(--dy)); opacity: var(--o1); }
 }
 
+/* celular: o grid continua animado, só um pouco mais devagar (camada isolada, barata) */
 @media (max-width: 900px) {
   .sunset-grid-flow-layer path {
-    animation: none;
+    animation-duration: 5s;
   }
 }
 
@@ -875,7 +876,7 @@ ul {
   transform: translateY(-3px);
 }
 
-/* ===== Tilt 3D ===== */
+/* ===== Tilt 3D (deve ficar depois das regras dos cards) ===== */
 .tilt-3d {
   transition: transform 0.12s ease-out, border-color 0.25s var(--ease), background-color 0.25s var(--ease);
 }
@@ -950,4 +951,28 @@ ul {
   width: 8px;
   height: 8px;
   background: var(--ghost-color, #FF9E00);
+}
+
+/* ===== Entrada leve no mobile (fade + deslize ao rolar) ===== */
+/* só opacity e transform: roda no compositor, sem recalcular layout */
+html .build-box.m-reveal:not(.build-settled) {
+  opacity: 0;
+  transform: translate3d(0, 22px, 0);
+  transition: opacity 0.55s var(--ease), transform 0.55s var(--ease) !important;
+}
+
+html .build-box.m-reveal.m-in:not(.build-settled) {
+  opacity: 1;
+  transform: none;
+}
+
+/* feedback de toque (celular não tem hover) */
+@media (hover: none) {
+  .btn:active,
+  .social-btn:active,
+  .cyber-card:active,
+  .skill-card:active,
+  .projeto-card:active {
+    transform: scale(0.98);
+  }
 }

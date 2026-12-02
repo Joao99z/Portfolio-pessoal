@@ -1,7 +1,34 @@
 
 (function () {
   if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-  if (window.innerWidth < 700) return;
+  if (window.innerWidth < 700) { mobileReveal(); return; }
+
+  function mobileReveal() {
+    if (!('IntersectionObserver' in window)) return;
+    const items = Array.from(document.querySelectorAll('.build-box'));
+    items.forEach((el) => el.classList.add('m-reveal'));
+
+    const io = new IntersectionObserver((entries) => {
+      const vis = entries
+        .filter((e) => e.isIntersecting)
+        .sort((a, b) => (a.boundingClientRect.top - b.boundingClientRect.top) || (a.boundingClientRect.left - b.boundingClientRect.left));
+
+      vis.forEach((entry, i) => {
+        const el = entry.target;
+        const delay = Math.min(i, 4) * 80;
+        io.unobserve(el);
+        el.style.transitionDelay = delay + 'ms';
+        requestAnimationFrame(() => el.classList.add('m-in'));
+        setTimeout(() => {
+          el.classList.remove('m-reveal', 'm-in');
+          el.classList.add('build-settled');
+          el.style.transitionDelay = '';
+        }, 700 + delay);
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
+
+    items.forEach((el) => io.observe(el));
+  }
 
   const COLORS = [
     { id: 'PTR-1', color: '#FF9E00' },
