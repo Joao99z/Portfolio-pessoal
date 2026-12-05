@@ -10,7 +10,6 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600&family=JetBrains+Mono:wght@400;700&family=Orbitron:wght@700;800&display=swap" rel="stylesheet">
-  <!-- Ícones: só os dois pesos usados (bold e duotone) -->
   <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/bold/style.css">
   <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/duotone/style.css">
 
@@ -18,7 +17,6 @@
 </head>
 <body>
 
-  <!-- Fundo synthwave: camada estática (pintada uma vez) -->
   <svg class="sunset-animated-bg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
     <defs>
       <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
@@ -55,7 +53,6 @@
     <rect y="557" width="1440" height="5" fill="url(#hz)"/>
   </svg>
 
-  <!-- Camada pequena só com as linhas horizontais em movimento -->
   <svg class="sunset-grid-flow-layer" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
     <defs><clipPath id="flow-clip"><rect y="562" width="1440" height="338"/></clipPath></defs>
     <g clip-path="url(#flow-clip)" fill="none" stroke="#ff3fd0">
@@ -71,10 +68,9 @@
       <path d="M-200 778.6H1640" stroke-width="2.15" style="--dy:57.0px;--o0:0.79;--o1:0.86"/>
       <path d="M-200 835.7H1640" stroke-width="2.27" style="--dy:64.3px;--o0:0.86;--o1:0.92"/>
       <path d="M-200 900.0H1640" stroke-width="2.40" style="--dy:71.7px;--o0:0.92;--o1:0.00"/>
-      </g>
+    </g>
   </svg>
 
-  <!-- Palmeiras em primeiro plano -->
   <svg class="sunset-palms" viewBox="0 0 1440 440" aria-hidden="true" focusable="false">
     <defs><symbol id="palm" overflow="visible"><path d="M-5 0C1-60-9-130 9-205L17-203C2-128 12-58 6 0Z"/>
 <g transform="translate(13 -204)">
@@ -136,13 +132,12 @@
         </div>
 
         <div class="hero-imagem-wrapper build-box">
-          <div class="cyber-frame tilt-3d">
+          <div class="cyber-frame">
             <span class="corner tl"></span>
             <span class="corner br"></span>
             <img
-              src="img/foto-perfil.jpg"
+              src="img/foto-perfil.webp"
               width="280" height="360"
-              onerror="if(!this.dataset.t){this.dataset.t=1;this.src='img/perfil.png';}else if(this.dataset.t==1){this.dataset.t=2;this.src='img/perfil.jpeg';}else if(this.dataset.t==2){this.dataset.t=3;this.src='img/Perfil.jpg';}else if(this.dataset.t==3){this.dataset.t=4;this.src='img/foto.jpg';}"
               alt="Foto de perfil de João Marcos Oliveira Peres"
               class="foto-perfil"
               decoding="async"
@@ -165,7 +160,7 @@
         </div>
 
         <div class="bento-sobre">
-          <article class="cyber-card card-principal build-box tilt-3d">
+          <article class="cyber-card card-principal build-box">
             <h3><i class="ph-duotone ph-code-block"></i> Arquitetura & Mentalidade</h3>
             <p>
               Sou <strong>João Marcos Oliveira Peres</strong>, estudante de <strong>Análise e Desenvolvimento de Sistemas</strong> pelo Instituto Federal do Triângulo Mineiro (IFTM). Busco unir código limpo, arquitetura sólida e interfaces rápidas.
@@ -175,13 +170,13 @@
             </p>
           </article>
 
-          <article class="cyber-card build-box tilt-3d">
+          <article class="cyber-card build-box">
             <h3><i class="ph-duotone ph-graduation-cap"></i> Formação</h3>
             <p><strong>ADS — IFTM Campus Paracatu</strong></p>
             <span class="mono-destaque">STATUS: EM_ANDAMENTO</span>
           </article>
 
-          <article class="cyber-card build-box tilt-3d">
+          <article class="cyber-card build-box">
             <h3><i class="ph-duotone ph-game-controller"></i> Fora da Rede</h3>
             <p>Hardware e otimização de PCs, jogos competitivos, automobilismo e colecionáveis técnicos.</p>
           </article>
@@ -197,49 +192,49 @@
         </div>
 
         <div class="skills-grid">
-          <article class="skill-card build-box tilt-3d">
+          <article class="skill-card build-box">
             <i class="ph-duotone ph-file-html skill-icon"></i>
             <h3>HTML5 Semântico</h3>
             <p>Estruturação limpa, acessível e otimizada para aplicações web modernas.</p>
           </article>
 
-          <article class="skill-card build-box tilt-3d">
+          <article class="skill-card build-box">
             <i class="ph-duotone ph-file-css skill-icon"></i>
             <h3>CSS3 & Animações</h3>
             <p>Layouts responsivos com CSS Grid, Flexbox, variáveis e animações keyframe.</p>
           </article>
 
-          <article class="skill-card build-box tilt-3d">
+          <article class="skill-card build-box">
             <i class="ph-duotone ph-coffee skill-icon"></i>
             <h3>Java & POO</h3>
             <p>Programação Orientada a Objetos, modelagem de classes e lógica estruturada.</p>
           </article>
 
-          <article class="skill-card build-box tilt-3d">
+          <article class="skill-card build-box">
             <i class="ph-duotone ph-terminal-window skill-icon"></i>
             <h3>Python</h3>
             <p>Desenvolvimento de scripts, automação de tarefas e lógica de programação.</p>
           </article>
 
-          <article class="skill-card build-box tilt-3d">
+          <article class="skill-card build-box">
             <i class="ph-duotone ph-code-block skill-icon"></i>
             <h3>Linguagem C</h3>
             <p>Programação estruturada, lógica de baixo nível e fundamentos de sistemas.</p>
           </article>
 
-          <article class="skill-card build-box tilt-3d">
+          <article class="skill-card build-box">
             <i class="ph-duotone ph-database skill-icon"></i>
             <h3>PostgreSQL</h3>
             <p>Bancos de dados relacionais, consultas SQL, integridade e funções.</p>
           </article>
 
-          <article class="skill-card build-box tilt-3d">
+          <article class="skill-card build-box">
             <i class="ph-duotone ph-linux-logo skill-icon"></i>
             <h3>Linux & Redes</h3>
             <p>Administração Debian, servidores Samba/FTP e automação via shell.</p>
           </article>
 
-          <article class="skill-card build-box tilt-3d">
+          <article class="skill-card build-box">
             <i class="ph-duotone ph-circuitry skill-icon"></i>
             <h3>Arduino & ESP32</h3>
             <p>Prototipagem de circuitos, sensores e integração hardware-software.</p>
@@ -256,10 +251,10 @@
         </div>
 
         <div class="projetos-grid">
-          <article class="projeto-card build-box tilt-3d">
+          <article class="projeto-card build-box">
             <div class="projeto-img-box">
               <span class="proj-badge live">LIVE // APP</span>
-              <img src="img/Projeto-WinTune.png" loading="lazy" decoding="async" alt="Captura de tela da interface do WinTune Script Builder 1.0">
+              <img src="img/PROJETO-WINTUNE.webp" loading="lazy" decoding="async" alt="Captura de tela da interface do WinTune Script Builder 1.0">
             </div>
             <div class="projeto-conteudo">
               <h3>WinTune Script Builder 1.0</h3>
@@ -280,10 +275,10 @@
             </div>
           </article>
 
-          <article class="projeto-card build-box tilt-3d">
+          <article class="projeto-card build-box">
             <div class="projeto-img-box">
               <span class="proj-badge live">LIVE // APP</span>
-              <img src="img/Projeto-FinanceJM.png" loading="lazy" decoding="async" alt="Captura de tela do dashboard financeiro JM Finance v1.0 com gráfico de despesas e extrato">
+              <img src="img/PROJETO-FINANCEJM.webp" loading="lazy" decoding="async" alt="Captura de tela do dashboard financeiro JM Finance v1.0 com gráfico de despesas e extrato">
             </div>
             <div class="projeto-conteudo">
               <h3>JM Finance v1.0</h3>
@@ -304,10 +299,10 @@
             </div>
           </article>
 
-          <article class="projeto-card build-box tilt-3d">
+          <article class="projeto-card build-box">
             <div class="projeto-img-box">
               <span class="proj-badge study">ESTUDO // PGWEB</span>
-              <img src="img/PROJETO-LOJA.png" loading="lazy" decoding="async" alt="Captura de tela da página inicial da loja virtual de tecnologia">
+              <img src="img/PROJETO-LOJA.webp" loading="lazy" decoding="async" alt="Captura de tela da página inicial da loja virtual de tecnologia">
             </div>
             <div class="projeto-conteudo">
               <h3>Tech Store — Projeto de Estudo</h3>
@@ -325,10 +320,10 @@
             </div>
           </article>
 
-          <article class="projeto-card build-box tilt-3d">
+          <article class="projeto-card build-box">
             <div class="projeto-img-box">
               <span class="proj-badge study">ESTUDO // PGWEB</span>
-              <img src="img/PROJETO-WEBSITE-SERVICO.png" loading="lazy" decoding="async" alt="Captura de tela de landing page com tema escuro para serviço de otimização de PC">
+              <img src="img/PROJETO-WEBSITE-SERVICO.webp" loading="lazy" decoding="async" alt="Captura de tela de landing page com tema escuro para serviço de otimização de PC">
             </div>
             <div class="projeto-conteudo">
               <h3>Landing Page — Projeto de Estudo</h3>
@@ -346,10 +341,10 @@
             </div>
           </article>
 
-          <article class="projeto-card projeto-destaque build-box tilt-3d">
+          <article class="projeto-card projeto-destaque build-box">
             <div class="projeto-img-box">
               <span class="proj-badge study">ESTUDO // PGWEB</span>
-              <img src="img/Projeto-CurriculoWEB.png" loading="lazy" decoding="async" alt="Captura de tela da página de Currículo Web com foto de perfil, contato e formação acadêmica">
+              <img src="img/PROJETO-CURRICULO.webp" loading="lazy" decoding="async" alt="Captura de tela da página de Currículo Web com foto de perfil, contato e formação acadêmica">
             </div>
             <div class="projeto-conteudo">
               <h3>Currículo Web — Projeto de Estudo</h3>

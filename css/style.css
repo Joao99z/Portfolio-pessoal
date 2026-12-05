@@ -11,8 +11,8 @@
   --fonte-quadrada: 'Chakra Petch', sans-serif;
   --fonte-mono: 'JetBrains Mono', monospace;
   --ease: cubic-bezier(0.25, 0.8, 0.25, 1);
-  --transicao: transform 0.25s var(--ease), opacity 0.25s var(--ease), color 0.25s var(--ease),
-               background-color 0.25s var(--ease), border-color 0.25s var(--ease), text-shadow 0.25s var(--ease);
+  --transicao: transform 0.2s var(--ease), opacity 0.2s var(--ease), color 0.2s var(--ease),
+               background-color 0.2s var(--ease), border-color 0.2s var(--ease), text-shadow 0.2s var(--ease);
 }
 
 * {
@@ -73,12 +73,10 @@ ul {
   text-shadow: 0 0 10px rgba(255, 158, 0, 0.4);
 }
 
-/* ===== Intro (build) ===== */
 .build-box {
   transform-origin: center center;
 }
 
-/* sem transition enquanto o JS anima frame a frame */
 .nav-slide-box:not(.build-settled),
 .build-box:not(.build-settled) {
   transition: none !important;
@@ -141,8 +139,6 @@ ul {
   color: #12001F;
 }
 
-/* ===== Fundo ===== */
-/* SVG principal: 100% estático, pintado uma vez numa camada própria */
 .sunset-animated-bg {
   position: fixed;
   inset: 0;
@@ -153,7 +149,6 @@ ul {
   transform: translateZ(0);
 }
 
-/* Camada pequena e separada só para o grid em movimento */
 .sunset-grid-flow-layer {
   position: fixed;
   inset: 0;
@@ -180,7 +175,6 @@ ul {
   pointer-events: none;
 }
 
-/* escurece levemente para manter o texto legível */
 .sunset-shade {
   position: fixed;
   inset: 0;
@@ -189,13 +183,11 @@ ul {
   background: radial-gradient(ellipse at 50% 40%, rgba(26, 0, 53, 0.1), rgba(26, 0, 53, 0.5));
 }
 
-/* uma única animação; cada linha define seus valores via variáveis */
 @keyframes gridFlow {
   from { transform: translateY(0); opacity: var(--o0); }
   to   { transform: translateY(var(--dy)); opacity: var(--o1); }
 }
 
-/* celular: o grid continua animado, só um pouco mais devagar (camada isolada, barata) */
 @media (max-width: 900px) {
   .sunset-grid-flow-layer path {
     animation-duration: 5s;
@@ -233,7 +225,6 @@ ul {
   to   { transform: scale(2.8); opacity: 0; }
 }
 
-/* ===== Header ===== */
 .header {
   position: sticky;
   top: 0;
@@ -324,7 +315,6 @@ ul {
   letter-spacing: 1px;
 }
 
-/* ===== Hero ===== */
 .hero {
   padding: 5.5rem 0;
   position: relative;
@@ -351,7 +341,6 @@ ul {
   margin-bottom: 1.4rem;
 }
 
-/* pulso feito com transform/opacity (sem repintar box-shadow) */
 .pulse-dot {
   position: relative;
   width: 8px;
@@ -382,10 +371,7 @@ ul {
 }
 
 .texto-neon {
-  background: linear-gradient(90deg, var(--accent), var(--texto-principal), var(--accent));
-  -webkit-background-clip: text;
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
+  color: var(--accent);
 }
 
 .cursor {
@@ -430,7 +416,6 @@ ul {
 
 .btn-primario:hover,
 .btn-primario:focus {
-  transform: translateY(-3px);
   background: #FFB238;
 }
 
@@ -443,7 +428,6 @@ ul {
 .btn-secundario:hover,
 .btn-secundario:focus {
   background: #3a1068;
-  transform: translateY(-3px);
 }
 
 .btn-full {
@@ -463,6 +447,7 @@ ul {
   background: var(--bg-card);
   border: 1px solid rgba(255, 158, 0, 0.45);
   box-shadow: 0 0 20px rgba(255, 158, 0, 0.16);
+  transition: var(--transicao);
 }
 
 .cyber-frame:hover {
@@ -513,7 +498,6 @@ ul {
   font-weight: 700;
 }
 
-/* ===== Sobre ===== */
 .bento-sobre {
   display: grid;
   grid-template-columns: 2fr 1fr;
@@ -521,7 +505,6 @@ ul {
   gap: 1.5rem;
 }
 
-/* cards grandes: sem clip-path (caro com tilt 3D); canto superior direito arredondado */
 .cyber-card {
   background: var(--bg-card);
   border: 1px solid var(--borda-hud);
@@ -573,7 +556,6 @@ ul {
   color: var(--accent);
 }
 
-/* ===== Skills ===== */
 .skills-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
@@ -599,11 +581,6 @@ ul {
   color: var(--accent);
   margin-bottom: 1rem;
   display: inline-block;
-  transition: var(--transicao);
-}
-
-.skill-card:hover .skill-icon {
-  transform: scale(1.12);
 }
 
 .skill-card h3 {
@@ -617,7 +594,6 @@ ul {
   font-size: 0.95rem;
 }
 
-/* ===== Projetos ===== */
 .projetos-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -675,11 +651,6 @@ ul {
   height: 100%;
   object-fit: cover;
   object-position: top center;
-  transition: transform 0.4s ease;
-}
-
-.projeto-card:hover .projeto-img-box img {
-  transform: scale(1.06);
 }
 
 .projeto-destaque {
@@ -759,7 +730,6 @@ ul {
   color: var(--accent);
 }
 
-/* ===== Contato ===== */
 .contato-wrapper {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -801,7 +771,6 @@ ul {
 .social-btn:focus {
   border-color: var(--accent);
   background-color: var(--bg-card-hover);
-  transform: translateY(-3px);
 }
 
 .contato-form {
@@ -832,7 +801,7 @@ ul {
   color: var(--texto-principal);
   font-family: var(--fonte-quadrada);
   font-size: 1rem;
-  transition: border-color 0.25s var(--ease), box-shadow 0.25s var(--ease);
+  transition: border-color 0.2s var(--ease), box-shadow 0.2s var(--ease);
 }
 
 .campo-grupo input:focus,
@@ -842,7 +811,6 @@ ul {
   box-shadow: 0 0 15px rgba(255, 158, 0, 0.25);
 }
 
-/* ===== Footer ===== */
 .footer {
   padding: 2rem 0;
   border: none;
@@ -873,19 +841,8 @@ ul {
 
 .voltar-topo:hover {
   text-shadow: 0 0 12px var(--accent);
-  transform: translateY(-3px);
 }
 
-/* ===== Tilt 3D (deve ficar depois das regras dos cards) ===== */
-.tilt-3d {
-  transition: transform 0.12s ease-out, border-color 0.25s var(--ease), background-color 0.25s var(--ease);
-}
-
-.tilt-3d:hover {
-  will-change: transform;
-}
-
-/* ===== Responsivo ===== */
 @media (max-width: 900px) {
   .hero-grid {
     grid-template-columns: 1fr;
@@ -942,7 +899,6 @@ ul {
   }
 }
 
-/* alça de redimensionamento no contorno tracejado da intro */
 .wire-ghost::after {
   content: '';
   position: absolute;
@@ -953,8 +909,6 @@ ul {
   background: var(--ghost-color, #FF9E00);
 }
 
-/* ===== Entrada leve no mobile (fade + deslize ao rolar) ===== */
-/* só opacity e transform: roda no compositor, sem recalcular layout */
 html .build-box.m-reveal:not(.build-settled) {
   opacity: 0;
   transform: translate3d(0, 22px, 0);
@@ -964,15 +918,4 @@ html .build-box.m-reveal:not(.build-settled) {
 html .build-box.m-reveal.m-in:not(.build-settled) {
   opacity: 1;
   transform: none;
-}
-
-/* feedback de toque (celular não tem hover) */
-@media (hover: none) {
-  .btn:active,
-  .social-btn:active,
-  .cyber-card:active,
-  .skill-card:active,
-  .projeto-card:active {
-    transform: scale(0.98);
-  }
 }
